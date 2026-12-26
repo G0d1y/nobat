@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Nobat/Nobat.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Nobat.Tests/Nobat.Tests.csproj" />
+  </Folder>
+</Solution>

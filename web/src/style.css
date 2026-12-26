@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "@fontsource-variable/vazirmatn";
+
+@theme {
+  --font-sans: 'Vazirmatn Variable', Tahoma, sans-serif;
+  --color-wall: #f6f3ee;
+  --color-paper: #fffdf9;
+  --color-dent: #eee9e0;
+  --color-ink: #221d1a;
+  --color-soft: #62574f;
+  --color-line: #221d1a1f;
+  --color-edge: #8d8177;
+  --color-plum: #6d2e46;
+  --color-plum-deep: #572237;
+  --color-blush: #f3e3e4;
+  --color-bad: #b3261e;
+}
+
+body { @apply bg-wall text-ink; font: 16px/1.7 var(--font-sans); }
+button, summary, select { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--color-plum); outline-offset: 2px; }
+
+/* A booking looks like the paper card that a salon gives you, with a tear line. */
+.ticket { --cut: 72%; position: relative; background: radial-gradient(circle 10px at 0 var(--cut), #0000 98%, var(--color-paper)) left / 51% 100% no-repeat, radial-gradient(circle 10px at 100% var(--cut), #0000 98%, var(--color-paper)) right / 51% 100% no-repeat; border-radius: 16px; filter: drop-shadow(0 1px 2px #221d1a1f); }
+.ticket::after { content: ''; position: absolute; inset: var(--cut) 20px auto; border-top: 2px dashed var(--color-line); }
